@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ems-frontend/static/css/main.d8eaf012.css",
+    "main.js": "/ems-frontend/static/js/main.e00bec25.js",
+    "static/media/bootstrap-icons.woff?": "/ems-frontend/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/ems-frontend/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/ems-frontend/index.html",
+    "main.d8eaf012.css.map": "/ems-frontend/static/css/main.d8eaf012.css.map",
+    "main.e00bec25.js.map": "/ems-frontend/static/js/main.e00bec25.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d8eaf012.css",
+    "static/js/main.e00bec25.js"
+  ]
+}
